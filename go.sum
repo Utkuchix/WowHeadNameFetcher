@@ -1,0 +1,6 @@
+github.com/andybalholm/cascadia v1.3.4 h1:vM2lgh0Vru9Vwyfm4cQqWP2HHMW0u0+2PAW7Q38Qufg=
+github.com/andybalholm/cascadia v1.3.4/go.mod h1:BLRmbRjpEtNKieZOCCvYj4RqN+KRA41GBe/5O+G93kM=
+github.com/diggernaut/goquery v1.0.3 h1:txo3FCtm86YbnGG1pe+Mp5b+sdX+DV6QUDwm13GXpRI=
+github.com/diggernaut/goquery v1.0.3/go.mod h1:zetICFwV7dlUsVapUKobOtCgtqm3RwFAu5Ohnhcwe7c=
+golang.org/x/net v0.56.0 h1:Rw8j/hFzGvJUZwNBXnAtf5sVDVt+65SK2C7IxCxZt5o=
+golang.org/x/net v0.56.0/go.mod h1:D3Ku6r+V6JROoZK144D2XfMHFcMq/0zSfLelVTCFKec=
